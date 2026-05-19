@@ -1,0 +1,33 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.tweet-hover:hover {
+    background-color: #0a0a0a;
+    transition: background-color 0.2s;
+}
+
+.nav-link {
+    transition: all 0.2s;
+}
+
+.nav-link.active {
+    color: white;
+    font-weight: 700;
+    border-bottom: 3px solid #1d9bf0;
+}
+
+.user-clickable:hover {
+    color: #1d9bf0;
+}
+
+/* FIXED LONG TEXT CUTTING */
+.tweet-content {
+    white-space: pre-wrap !important;
+    word-break: break-word !important;
+    overflow-wrap: break-word !important;
+    word-wrap: break-word !important;
+    max-width: 100% !important;
+    line-height: 1.5;
+    padding-right: 8px;
+}
